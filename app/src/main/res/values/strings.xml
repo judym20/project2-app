@@ -1,0 +1,115 @@
+<resources>
+    <string name="app_name">Project2App</string>
+    <string name="title_activity_camera_capture">CameraCaptureActivity</string>
+
+    <!-- Welcome / Login / Signup -->
+    <string name="welcome_slogan">Reveal your best shades with color analysis</string>
+    <string name="welcome_login">LOG IN</string>
+    <string name="welcome_signup">CREATE ACCOUNT</string>
+
+    <!-- Login -->
+    <string name="login_title">Log In</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Log In</string>
+    <string name="no_account_question">Don’t have an account?</string>
+    <string name="no_account_action">Sign Up</string>
+    <string name="login_welcome_back">Welcome Back</string>
+    <string name="remember_me">Remember me</string>
+    <string name="login_button_label">Log In</string>
+    <string name="login_success">Login successful!</string>
+
+
+    <!-- Signup -->
+    <string name="signup_title">Create Account</string>
+    <string name="signup_button">Create Account</string>
+    <string name="yes_account_question">Already have an account?</string>
+    <string name="yes_account_action">Log In</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="error_passwords_not_match">Passwords do not match</string>
+    <string name="account_created">Account created!</string>
+
+    <!-- Steps -->
+    <string name="step_one">Step 1 — Capture Your Photo</string>
+    <string name="step_two">Step 2 — Review Your Image</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="my_color_season">My Color Season</string>
+    <string name="todo_take_assessment">TO-DO: Take your color analysis assessment.</string>
+    <string name="begin_button">BEGIN</string>
+    <string name="logout">Logout</string>
+
+    <string name="what_to_look_for">What to look for:</string>
+    <string name="what_to_avoid">What to avoid:</string>
+    <string name="palette_colors">Palette colors:</string>
+
+
+    <!-- Setup  -->
+    <string name="step_one_title">Step 1: Prepare Your Photo</string>
+    <string name="step1_image_desc">Guide image for step 1</string>
+
+    <string name="best_results_title">For best results, please…</string>
+    <string name="good_tip1">Take your photo in neutral lighting — daylight or soft white is ideal</string>
+    <string name="good_tip2">Keep your face centered and fully visible</string>
+    <string name="good_tip3">Hold the phone steady at eye level</string>
+    <string name="good_tip4">Pull hair away from your face</string>
+
+    <string name="avoid_title">And avoid…</string>
+    <string name="bad_tip1">Overly warm or cool lighting</string>
+    <string name="bad_tip2">Makeup that alters your natural skin tone</string>
+    <string name="bad_tip3">Harsh shadows on one side of the face</string>
+
+    <string name="open_camera_button">OPEN CAMERA</string>
+
+
+    <!-- Camera -->
+    <string name="retake_photo">RETAKE</string>
+    <string name="confirm_photo">CONFIRM</string>
+    <string name="camera_title">Camera</string>
+
+    <!-- Confirm Photo -->
+    <string name="step_two_title">Step 2 — Review Your Image</string>
+    <string name="confirm_photo_instructions"> If you are satisfied with your photo, tap Confirm. Otherwise, you can retake it.</string>
+    <string name="retake_button">RETAKE</string>
+    <string name="confirm_button">CONFIRM</string>
+    <string name="error_no_image_received">Error: No image received.</string>
+
+
+    <!-- Pick Color -->
+    <string name="step_three_title">Step 3 — Select a Skin Sample</string>
+    <string name="pick_color_instructions">Tap the area of your skin that best represents your natural tone.</string>
+    <string name="selected_color_label">Selected color:</string>
+    <string name="back_button">BACK</string>
+    <string name="next_button">NEXT</string>
+    <string name="error_no_photo">No photo found.</string>
+    <string name="error_load_image">Could not load image.</string>
+
+    <!-- Analyzing -->
+    <string name="analyzing_title">Analyzing…</string>
+    <string name="analyzing_percent">%1$d%%</string>
+    <string name="analyzing_wait">This may take a moment.</string>
+
+    <string name="analysis_hue">Hue</string>
+    <string name="analysis_value">Value</string>
+    <string name="analysis_tone">Tone</string>
+
+
+    <!-- Results -->
+    <string name="results_title">Your Results:</string>
+    <string name="results_you_are">You are %1$s</string>
+    <string name="results_palette_label">Your Palette:</string>
+    <string name="results_look_for">Look for:</string>
+    <string name="results_avoid">Avoid:</string>
+
+    <!-- Retake section -->
+    <string name="results_not_happy">Not happy with your results?</string>
+    <string name="results_retake">Retake analysis</string>
+
+    <!-- Buttons -->
+    <string name="results_save">SAVE RESULTS</string>
+    <string name="results_dashboard">GO TO DASHBOARD</string>
+
+
+
+</resources>
